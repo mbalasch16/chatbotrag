@@ -1,0 +1,21 @@
+Python intro 
+    Python is a high-level programming language that is easy to learn and use.
+It is widely used for web development, data analysis, automation, and artificial intelligence.
+
+Python is popular because its code is simple, readable, and beginner-friendly.
+
+Key Features of Python
+
+Easy to read and write
+
+Interpreted language (runs line by line)
+
+High-level language (no complex memory handling)
+
+Free and open source
+
+Large collection of built-in libraries
+
+Platform independent (works on all operating systems)
+
+Supports multiple programming styles

@@ -1,0 +1,17 @@
+ML intro
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computers to learn from data and make predictions or decisions without being explicitly programmed.
+
+Instead of following fixed rules, machine learning systems identify patterns in data and improve their performance over time.
+
+Why Machine Learning Is Important
+- Automates decision-making
+- Handles large amounts of data
+- Improves accuracy over time
+- Powers many modern technologies
+
+Where Machine Learning Is Used
+- Recommendation systems (Netflix, YouTube)
+- Email spam filtering
+- Image and speech recognition
+- Healthcare predictions
+- Self-driving cars
